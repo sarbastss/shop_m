@@ -11,7 +11,8 @@ class WelcomeScreen extends StatefulWidget {
   @override
   State<WelcomeScreen> createState() => _WelcomeScreenState();
 }
-
+//tiktok:cheterai999 pas1234ai1234aiyak zmara ziatr la shewa
+//insta:i1.tavin p:tavin1ta4jabapechawanawa tavin
 class _WelcomeScreenState extends State<WelcomeScreen> {
   @override
   Widget build(BuildContext context) {
